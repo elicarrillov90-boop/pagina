@@ -1,0 +1,47 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f4f7fb; /* Fondo claro institucional */
+  color: #222524; /* Texto sobrio */
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #011752; /* Azul marino profundo */
+  padding: 20px;
+  text-align: center;
+  color: #ebebeb; /* Texto claro sobre fondo oscuro */
+}
+
+h1 {
+  margin: 0;
+  font-size: 2em;
+  color: #0078d7; /* Azul brillante para títulos */
+}
+
+p {
+  font-size: 1.1em;
+}
+
+section {
+  padding: 20px;
+  background-color: #ffffff; /* Fondo blanco para contraste */
+  color: #333; /* Texto principal */
+}
+
+h2 {
+  color: #005fa3; /* Azul medio para subtítulos */
+}
+
+ul {
+  list-style-type: circle;
+  padding-left: 20px;
+}
+
+footer {
+  background-color: #002040; /* Azul petróleo profundo */
+  color: #ebebeb;
+  text-align: center;
+  padding: 10px;
+  font-size: 0.9em;
+}

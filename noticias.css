@@ -1,0 +1,124 @@
+/* Estilos generales */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #fdf6f8;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+/* Contenedor principal de noticias */
+.noticias-ctp {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+/* Título de la sección */
+.noticias-ctp h2 {
+  text-align: center;
+  color: #d94f91;
+  font-size: 2.2em;
+  margin-bottom: 10px;
+}
+
+/* Introducción */
+.intro {
+  text-align: center;
+  font-size: 1.1em;
+  margin-bottom: 30px;
+  color: #555;
+}
+
+/* Tarjeta de noticia */
+.noticia-card {
+  position: relative;
+  background-color: #fff;
+  border: 2px solid #f3c1d9;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+  margin-bottom: 30px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 0.6s ease forwards;
+}
+
+/* Animación de entrada */
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Etiqueta de categoría */
+.noticia-card::before {
+  content: "Arte"; /* Puedes cambiar dinámicamente con JS */
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background-color: #d94f91;
+  color: white;
+  padding: 4px 8px;
+  font-size: 0.8em;
+  border-radius: 4px;
+  z-index: 2;
+}
+
+/* Imagen de la noticia */
+.noticia-card img {
+  width: 100%;
+  height: auto;
+  border-bottom: 1px solid #f3c1d9;
+}
+
+/* Contenido de la noticia */
+.noticia-info {
+  padding: 20px;
+}
+
+.noticia-info h3 {
+  color: #d94f91;
+  margin-top: 0;
+}
+
+.fecha {
+  font-size: 0.9em;
+  color: #999;
+  margin-bottom: 10px;
+  display: block;
+}
+
+/* Botón de lectura */
+.btn-leer {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 8px 16px;
+  background-color: #a3d5e0;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: background-color 0.3s ease;
+}
+
+.btn-leer:hover {
+  background-color: #7fc3d4;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .noticias-ctp {
+    padding: 10px;
+  }
+
+  .noticia-info h3 {
+    font-size: 1.2em;
+  }
+
+  .intro {
+    font-size: 1em;
+  }
+}

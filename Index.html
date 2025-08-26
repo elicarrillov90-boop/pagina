@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CTP de Copal</title>
+  <link rel="stylesheet" href="Styles.css"/>
+</head>
+<body class="body-inicio">
+  <header class="inicio-header">
+    <img src="Multimedia/Logo-cole.jpg" alt="Site Logo" class="inicio-logo" />
+    <nav class="inicio-nav">
+      <ul class="menu">
+        <li><a href="index.html" class="active">Inicio</a></li>
+
+        <li class="has-submenu">
+          <button type="button" class="submenu-toggle" aria-label="Abrir submenú Conózcanos">Conózcanos<span class="arrow">▶</span></button>
+          <ul class="submenu">
+            <li><a href="docentes.html">Nuestro Personal</a></li>
+            <li><a href="estudiantes.html">Estudiantes</a></li>
+            <li><a href="orientacion.html">Orientacion</a></li>
+            <li><a href="ctp.html">CTP de Copal</a></li>
+          </ul>
+        </li>
+
+        <li><a href="noticias.html">Noticias</a></li>
+
+        <li class="has-submenu">
+          <button type="button" class="submenu-toggle" aria-label="Abrir submenú Oferta Extracurricular">Oferta Extracurricular<span class="arrow">▶</span></button>
+          <ul class="submenu">
+            <li><a href="arte.html">Arte</a></li>
+            <li><a href="deporte.html">Deporte</a></li>
+            <li><a href="cooperativa.html">Cooperativa</a></li>
+          </ul>
+        </li>
+
+        <li><a href="informacion.html">Información y Documentación</a></li>
+        
+
+        <li class="has-submenu">
+          <button type="button" class="submenu-toggle" aria-label="Abrir submenú Oferta Técnica">Oferta Técnica<span class="arrow">▶</span></button>
+          <ul class="submenu">
+            <li><a href="oferta-demanda.html">Oferta-Demanda</a></li>
+            <li><a href="talleres.html">Talleres</a></li>
+            <li><a href="especialidad.html">Especialidad</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="inicio-main">
+    <section class="inicio-main-section1">
+      <div class="fondo-inicio">
+        <div class="inicio-bienvenida">
+          <h1>Bienvenidos</h1>
+          <p>Nos alegra contar con su visita. Este sitio representa la dedicación de nuestra comunidad educativa.</p>
+        </div>
+        
+        </div>
+      </div>
+    </section>
+
+    <section class="inicio-main-sobre-nosotros">
+      <div class="inicio-sobre-valores">
+        <h2>Nuestros Valores</h2>
+        <p>Nuestra institución se basa en el respeto, la solidaridad, el amor y la tolerancia. Tenemos una política de tolerancia cero respecto al bullying.</p>
+      </div>
+      <div class="inicio-sobre-comunidad">
+        <h2>Nuestra Comunidad</h2>
+        <p>Nuestra institución se encuentra en el pueblo costero de Copal, una comunidad humilde.</p>
+      </div>
+      <div class="inicio-sobre-contactos">
+        <h2>Contactos Administrativos</h2>
+        <ul>
+          <li>Correo del colegio: <a href="mailto:ctpdecopal@gmail.com">ctpdecopal@gmail.com</a></li>
+        </ul>
+      </div>
+      <div class="inicio-sobre-redes">
+        <h2>Redes Sociales</h2>
+        <a href="https://wa.me/+50689680487" target="_blank" class="inicio-icono-whatsapp">
+          <img src="Multimedia/Icono-what.png" alt="WhatsApp" class="inicio-icono-img"/>
+        </a>
+        <a href="https://www.facebook.com/share/1EDovzvrvL/" target="_blank" class="inicio-icono-facebook">
+          <img src="Multimedia/Icono-Face.png" alt="Facebook" class="inicio-icono-img"/>
+        </a>
+      </div>
+    </section>
+
+    <section class="inicio-main-historia">
+      <div class="inicio-historia-texto">
+        <h2>Nuestra Historia</h2>
+        <p>Fundado en 2005 para darle más opciones de estudio a los niños de Copal</p>
+      </div>
+      <div class="inicio-historia-video">
+        <iframe width="100%" height="250" src="https://www.youtube.com/embed/VIDEO_ID" title="Historia del CTP de Copal" frameborder="0" allowfullscreen></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="inicio-footer">
+    <p>©CTP de Copal | Página realizada por la especialidad de Desarrollo Web</p>
+  </footer>
+
+  <script src="Java.js"></script>
+  <script>
+  document.querySelectorAll('.submenu-toggle').forEach(button => {
+    button.addEventListener('click', () => {
+      const parent = button.closest('.has-submenu');
+      parent.classList.toggle('open');
+
+      // Cierra otros submenús si quieres comportamiento exclusivo
+      document.querySelectorAll('.has-submenu').forEach(item => {
+        if (item !== parent) {
+          item.classList.remove('open');
+        }
+      });
+    });
+  });
+
+  // Opcional: cerrar submenús al hacer clic fuera
+  document.addEventListener('click', (e) => {
+    if (!e.target.closest('.has-submenu')) {
+      document.querySelectorAll('.has-submenu').forEach(item => item.classList.remove('open'));
+    }
+  });
+  document.querySelectorAll('.submenu a').forEach(link => {
+  link.addEventListener('click', () => {
+    document.querySelectorAll('.has-submenu').forEach(item => item.classList.remove('open'));
+  });
+});
+
+</script>
+
+</body>
+</html>

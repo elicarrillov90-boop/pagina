@@ -1,0 +1,87 @@
+/* Fuente base */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f7fb; /* Fondo claro institucional */
+  color: #1a1a1a; /* Texto principal, ligeramente más profundo que #333 */
+}
+
+/* Encabezado */
+.encabezado {
+  background-color: #011752; /* Azul marino profundo */
+  text-align: center;
+  padding: 60px 20px;
+  color: #ffffff; /* Texto blanco para alto contraste */
+}
+
+.encabezado h1 {
+  font-size: 3rem;
+  margin-bottom: 0.3em;
+}
+
+.subtitulo {
+  font-size: 1.2rem;
+  color: #cdd9f0; /* Azul claro para subtítulos sobre fondo oscuro */
+}
+
+/* Contenido principal */
+.contenido-principal {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+/* Sección de valores */
+.valores {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  margin-bottom: 2em;
+}
+
+.valores div {
+  max-width: 400px;
+  background-color: #e3ecff; /* Azul pastel suave, armoniza con #cdd9f0 */
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05); /* Sombra ligera */
+}
+
+/* Botones */
+.botones-oferta {
+  margin: 2em 0;
+}
+
+.boton {
+  display: inline-block;
+  margin: 0 10px;
+  padding: 0.8em 1.5em;
+  background-color: #0078d7; /* Azul brillante institucional */
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.boton:hover {
+  background-color: #005fa3; /* Azul medio para hover */
+}
+
+/* Frase destacada */
+.frase-destacada blockquote {
+  font-size: 1.5rem;
+  font-style: italic;
+  color: #011752; /* Azul marino para énfasis */
+  margin-top: 2em;
+}
+
+/* Pie de página */
+.pie-pagina {
+  background-color: #011752; /* Consistencia con encabezado */
+  text-align: center;
+  padding: 20px;
+  color: #cdd9f0; /* Azul claro para texto secundario */
+  font-size: 0.9rem;
+}

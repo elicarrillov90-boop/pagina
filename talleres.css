@@ -1,0 +1,117 @@
+/* Reset básico */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f4f7fb; /* Fondo claro institucional */
+  color: #222524; /* Texto sobrio */
+}
+
+/* Menú principal */
+.menu-principal ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  margin: 0;
+  background-color: #ffffff;
+  border-bottom: 2px solid #cdd9f0; /* Azul claro institucional */
+}
+
+.menu-principal li {
+  position: relative;
+}
+
+.menu-principal a {
+  text-decoration: none;
+  color: #0078d7; /* Azul vibrante institucional */
+  font-weight: bold;
+  padding: 10px 14px;
+  transition: background-color 0.3s ease;
+}
+
+.menu-principal a:hover {
+  background-color: #cdd9f0; /* Hover azul claro */
+  border-radius: 6px;
+}
+
+/* Submenú */
+.submenu-items {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #ffffff;
+  border: 2px solid #cdd9f0;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+  display: none;
+  flex-direction: column;
+  min-width: 180px;
+  z-index: 10;
+}
+
+.submenu:hover .submenu-items {
+  display: flex;
+}
+
+.submenu-items li a {
+  padding: 10px 14px;
+  color: #555;
+  font-weight: normal;
+}
+
+.submenu-items li a:hover {
+  background-color: #0078d7;
+  color: white;
+}
+
+/* Contenido principal */
+.contenido-pagina {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.contenido-pagina h1 {
+  color: #0078d7; /* Azul vibrante para títulos */
+  font-size: 2em;
+  margin-bottom: 10px;
+}
+
+.intro {
+  font-size: 1.1em;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.bloque-info {
+  margin-bottom: 30px;
+}
+
+.bloque-info h2 {
+  color: #011752; /* Azul profundo para subtítulos */
+  font-size: 1.4em;
+  margin-bottom: 10px;
+}
+
+.bloque-info p,
+.bloque-info ul {
+  color: #222524;
+  font-size: 1em;
+  line-height: 1.6;
+}
+
+.bloque-info ul {
+  padding-left: 20px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9em;
+  color: #999;
+}

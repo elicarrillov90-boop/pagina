@@ -1,0 +1,288 @@
+/* Variables de colores institucionales */
+:root {
+  --color-primario: #011752;         /* Azul profundo */
+  --color-secundario: #0078d7;       /* Azul vibrante */
+  --color-terciario: #a3d5e0;        /* Celeste claro */
+  --color-fondo: #f4f7fb;            /* Fondo claro */
+  --color-blanco: #ffffff;
+  --color-texto: #222524;            /* Texto sobrio */
+  --sombra: 0 4px 15px rgba(0,0,0,0.1);
+  --radio-bordes: 10px;
+  --transicion: 0.3s ease;
+}
+
+/* Reset y base */
+* {
+  box-sizing: border-box;
+}
+
+body.pagina-orientacion {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 0 20px 40px;
+  line-height: 1.6;
+}
+
+/* Header */
+.header-principal {
+  text-align: center;
+  padding-bottom: 20px;
+  margin-bottom: 40px;
+  border-bottom: 3px solid var(--color-secundario);
+}
+
+.titulo-principal {
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--color-primario);
+  letter-spacing: 2px;
+  user-select: none;
+}
+
+/* Secciones */
+.contenido-principal > section {
+  margin-bottom: 50px;
+  animation: fadeIn 0.8s ease forwards;
+}
+
+/* Subtítulos */
+.subtitulo {
+  font-size: 2rem;
+  color: var(--color-secundario);
+  margin-bottom: 20px;
+  border-left: 5px solid var(--color-secundario);
+  padding-left: 15px;
+  font-weight: 600;
+  user-select: none;
+}
+
+/* Texto destacado */
+.texto-destacado {
+  background-color: rgba(0, 120, 215, 0.1); /* Azul vibrante con transparencia */
+  border-left: 6px solid var(--color-secundario);
+  padding: 20px 25px;
+  font-weight: 600;
+  font-size: 1.15rem;
+  border-radius: var(--radio-bordes);
+  margin-bottom: 25px;
+  color: var(--color-texto);
+}
+
+/* Texto normal */
+.texto-normal {
+  font-size: 1.1rem;
+  margin-bottom: 25px;
+  color: var(--color-texto);
+}
+
+/* Cita destacada */
+.cita-destacada {
+  background-color: rgba(163, 213, 224, 0.2); /* Celeste claro con transparencia */
+  border-left: 6px solid var(--color-terciario);
+  padding: 25px 30px;
+  border-radius: var(--radio-bordes);
+  font-style: italic;
+  margin: 40px 0;
+  box-shadow: var(--sombra);
+  user-select: none;
+}
+
+.texto-cita {
+  margin: 0 0 10px;
+  font-size: 1.15rem;
+  color: var(--color-texto);
+}
+
+.autor-cita {
+  text-align: right;
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--color-terciario);
+}
+
+/* Lista de grados */
+.lista-grados {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.item-grado {
+  background-color: var(--color-blanco);
+  box-shadow: var(--sombra);
+  padding: 20px 25px;
+  border-radius: var(--radio-bordes);
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  cursor: pointer;
+  border-left: 6px solid var(--color-secundario);
+  transition: background-color var(--transicion), box-shadow var(--transicion), transform var(--transicion);
+  user-select: none;
+}
+
+.item-grado:hover {
+  background-color: var(--color-secundario);
+  color: var(--color-blanco);
+  box-shadow: 0 8px 25px rgba(0, 120, 215, 0.3);
+  transform: translateY(-5px);
+}
+
+.item-grado:hover .icono-grado {
+  filter: brightness(0) invert(1);
+}
+
+.icono-grado {
+  font-size: 1.8rem;
+  transition: filter var(--transicion);
+}
+
+.texto-grado {
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+/* Misión y Visión */
+.seccion-mision-vision {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 30px;
+}
+
+.tarjeta-mision, .tarjeta-vision {
+  background-color: var(--color-blanco);
+  box-shadow: var(--sombra);
+  border-radius: var(--radio-bordes);
+  padding: 30px 25px;
+  text-align: center;
+  transition: transform var(--transicion), box-shadow var(--transicion);
+  user-select: none;
+}
+
+.tarjeta-mision:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 15px 30px rgba(0, 120, 215, 0.3);
+  border-top: 6px solid var(--color-secundario);
+}
+
+.tarjeta-vision:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 15px 30px rgba(163, 213, 224, 0.3);
+  border-top: 6px solid var(--color-terciario);
+}
+
+.imagen-tarjeta {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  margin-bottom: 18px;
+  filter: drop-shadow(1px 2px 2px rgba(0,0,0,0.1));
+}
+
+.titulo-tarjeta {
+  font-size: 1.5rem;
+  color: var(--color-primario);
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.texto-tarjeta {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--color-texto);
+}
+
+/* Animación fadeIn */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Modal */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.oculta {
+  display: none !important;
+}
+
+.modal-contenido {
+  background-color: var(--color-blanco);
+  border-radius: var(--radio-bordes);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+  padding: 30px 35px;
+  max-width: 480px;
+  width: 90%;
+  color: var(--color-texto);
+  position: relative;
+  font-size: 1rem;
+  line-height: 1.5;
+  user-select: text;
+}
+
+#cerrar-modal {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  background: none;
+  border: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+  color: var(--color-secundario);
+  transition: color 0.25s ease;
+  user-select: none;
+}
+
+#cerrar-modal:hover {
+  color: var(--color-terciario);
+}
+
+/* Contenedor info modal */
+#contenedor-info h2 {
+  margin-top: 0;
+  margin-bottom: 12px;
+  color: var(--color-primario);
+  font-weight: 700;
+  font-size: 1.6rem;
+}
+
+#contenedor-info p {
+  margin: 10px 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .contenido-principal {
+    padding: 0 10px;
+  }
+
+  .titulo-principal {
+    font-size: 2.3rem;
+  }
+
+  .subtitulo {
+    font-size: 1.5rem;
+  }
+
+}

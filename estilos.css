@@ -1,0 +1,152 @@
+/* Estilos generales del body */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f7fb; /* Fondo claro institucional */
+  color: #222524; /* Texto sobrio */
+}
+
+/* Encabezado y navegación */
+header {
+  background-color: #011752; /* Azul marino profundo */
+  padding: 10px 0;
+}
+
+nav .menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+}
+
+nav .menu li {
+  margin: 0 15px;
+}
+
+nav .menu a {
+  color: #ebebeb; /* Texto claro sobre fondo oscuro */
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Área principal */
+main {
+  padding: 20px;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #0078d7; /* Azul brillante para títulos */
+}
+
+/* Dropdown general */
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+/* Botón del dropdown */
+.dropbtn {
+  background-color: #0078d7; /* Azul brillante institucional */
+  color: white;
+  padding: 12px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Menú desplegable */
+.submenu {
+  display: none;
+  position: absolute;
+  background-color: #ffffff;
+  min-width: 240px;
+  box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+  z-index: 1;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  border-radius: 6px;
+  border: 1px solid #cdd9f0; /* Borde azul claro */
+}
+
+.dropdown:hover .submenu {
+  display: block;
+}
+
+.submenu li {
+  position: relative;
+}
+
+.submenu li a,
+.submenu li span {
+  color: #333;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  font-size: 14px;
+}
+
+.submenu li a:hover,
+.submenu li span:hover {
+  background-color: #cdd9f0; /* Hover azul claro */
+}
+
+/* Submenú lateral */
+.has-submenu {
+  position: relative;
+}
+
+.submenu-right {
+  display: none;
+  position: absolute;
+  top: 0;
+  left: 100%;
+  background-color: #ffffff;
+  min-width: 220px;
+  box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  border-radius: 6px;
+  border: 1px solid #cdd9f0;
+  z-index: 2;
+}
+
+.has-submenu:hover .submenu-right {
+  display: block;
+}
+
+.submenu-right li a {
+  color: #333;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  font-size: 14px;
+}
+
+.submenu-right li a:hover {
+  background-color: #cdd9f0;
+}
+
+/* Estilos del visor y botón de descarga */
+#visorDocumento {
+  margin-top: 20px;
+  border: 1px solid #cdd9f0;
+  border-radius: 6px;
+}
+
+#descargar {
+  display: inline-block;
+  margin-top: 10px;
+  text-decoration: none;
+  background-color: #0078d7; /* Azul brillante institucional */
+  color: white;
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-size: 16px;
+}

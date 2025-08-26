@@ -1,0 +1,172 @@
+/* inicio */
+.Contenedor_Total_Docentes {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #f4f7fb; /* Fondo claro institucional */
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+/* Título principal */
+.Caja_Titulo_Docentes {
+    margin-bottom: 20px;
+}
+
+.Titulo_Docentes {
+    font-size: 28px;
+    color: #0078d7; /* Azul brillante institucional */
+    font-family: 'Segoe UI', sans-serif;
+    border-bottom: 2px solid #0078d7;
+    display: inline-block;
+    padding-bottom: 5px;
+    text-shadow: #0078d7 3px 3px 6px;
+}
+
+/* Enlaces */
+.Contenedor_Total_Docentes div a {
+    background-color: #ebebeb; /* Fondo claro para botones */
+    color: #011752; /* Texto oscuro institucional */
+    border: none;
+    padding: 15px 30px;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.3s;
+    margin-bottom: 25px;
+    border: 1px solid #002040;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.Contenedor_Total_Docentes div a:hover {
+    background-color: #005fa3; /* Hover azul medio */
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+/*---Docente---*/
+.body_Docentes {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f4f7fb;
+    margin: 0;
+    padding: 0;
+}
+
+.body_Docentes_Inicio {
+    background: url('/IMG/Fondo_Docentes.jpg') no-repeat center center fixed;
+    margin: 0;
+    padding: 0;
+    background-size: cover;
+}
+
+/* Título principal */
+.Titulos_Docentes {
+    text-align: center;
+    font-size: 32px;
+    color: #0078d7;
+    margin: 40px 0 20px;
+    text-shadow: #0078d7 3px 3px 6px;
+}
+
+/* Contenedor del equipo */
+.equipo {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 60px;
+    padding: 20px;
+}
+
+/* Cada tarjeta */
+.equipo div {
+    text-align: center;
+    max-width: 250px;
+}
+
+/* Nombre de la persona */
+.equipo h2 {
+    font-size: 20px;
+    color: #1d6b36; /* Verde elegante */
+    margin-bottom: 15px;
+    text-shadow: #1d6b36 2px 2px 4px;
+}
+
+/* Imagen circular */
+.equipo img {
+    width: 160px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Título profesional */
+.equipo h3 {
+    font-size: 18px;
+    font-weight: bold;
+    color: #005fa3; /* Azul medio institucional */
+    margin-bottom: 5px;
+    border-bottom: 2px solid #005fa3;
+    margin-bottom: 10px;
+}
+
+/* Cargo */
+.equipo p {
+    font-size: 13px;
+    color: #888888; /* Gris claro */
+    letter-spacing: 0.5px;
+    margin: 0;
+}
+
+/* Botones */
+/* Ocultar el modal por defecto */
+input[type="checkbox"] {
+    display: none;
+}
+
+.modal-overlay {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0,0,0,0.6);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+input[type="checkbox"]:checked ~ .modal-overlay {
+    display: flex;
+}
+
+.modal-box {
+    background: #ffffff;
+    padding: 2rem;
+    border-radius: 10px;
+    max-width: 400px;
+    width: 90%;
+    box-shadow: 0 0 15px rgba(0,0,0,0.4);
+    text-align: center;
+}
+
+label.boton {
+    display: inline-block;
+    background: #0078d7; /* Azul brillante */
+    color: white;
+    padding: 10px 20px;
+    margin: 20px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+label.boton:hover {
+    background: #005fa3; /* Hover azul medio */
+    transform: translateY(-2px);
+}
+
+label.boton.cerrar {
+    background: #dc3545; /* Rojo institucional para cerrar */
+    margin-top: 20px;
+}
